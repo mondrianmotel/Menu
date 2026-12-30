@@ -403,6 +403,25 @@
   .acc-painel[hidden] { display: none; }
   .acc-painel .prato { margin: 8px 0; }
 
+  /* ---------- SEXSHOP: produtos com foto e botões com capa ---------- */
+  .prato.com-foto { display: flex; gap: 12px; padding: 10px; }
+  .prato.com-foto img { width: 96px; height: 96px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
+  .prato.com-foto .corpo { flex: 1; min-width: 0; }
+  .prato.com-foto .linha { flex-direction: column; gap: 2px; align-items: stretch; }
+  .prato.com-foto .preco { order: 3; margin-top: 2px; }
+  .prato.com-foto p { margin-top: 4px; }
+  .acc-btn.com-capa {
+    height: 96px;
+    align-items: flex-end;
+    background-color: #6d0f2a;
+    background-size: cover;
+    background-position: center;
+  }
+  .acc-btn.cp-apimentar { background-image: linear-gradient(rgba(0,0,0,.2), rgba(0,0,0,.65)), url("fotos/apimentar.jpg"); }
+  .acc-btn.cp-banho { background-image: linear-gradient(rgba(0,0,0,.2), rgba(0,0,0,.65)), url("fotos/banho%20relaxante.jpg"); }
+  .prato.esgotado .corpo > .linha, .prato.esgotado .corpo > p { opacity: .5; }
+  .prato.esgotado img { opacity: .45; filter: grayscale(1); }
+
   /* ---------- LOCALIZAÇÃO ---------- */
   .card {
     background: #fff;
@@ -474,8 +493,7 @@
     <a href="#quartos" data-aba="quartos">Suítes</a>
     <a href="#cozinha" data-aba="cozinha">Cozinha 24h</a>
     <a href="#cardapio" data-aba="cardapio">Cardápio</a>
-    <!-- EDITE AQUI: nome do arquivo da página do SexShop (se mudar o nome do arquivo, troque aqui e na seção Início) -->
-    <a href="sexshop.html">SexShop</a>
+    <a href="#sexshop" data-aba="sexshop">SexShop</a>
     <a href="#localizacao" data-aba="localizacao">Localização</a>
   </nav>
 </header>
@@ -502,7 +520,7 @@
     <a class="capa c-quartos" href="#quartos">Suítes</a>
     <a class="capa c-cozinha" href="#cozinha">Cozinha 24h</a>
     <a class="capa c-cardapio" href="#cardapio">Cardápio</a>
-    <a class="capa c-sexshop" href="sexshop.html">SexShop</a>
+    <a class="capa c-sexshop" href="#sexshop">SexShop</a>
     <a class="capa c-local" href="#localizacao">Localização</a>
   </nav>
 </section>
@@ -785,6 +803,124 @@
   </div>
   <div class="prato">
     <div class="linha"><h3>Item de conveniência</h3><span class="preco">R$ 00,00</span></div>
+  </div>
+</section>
+
+<!-- ================= SEXSHOP ================= -->
+<section id="aba-sexshop" class="aba">
+  <h2>SexShop</h2>
+  <p class="sub">Conteúdo para maiores de 18 anos. Toque em uma categoria para ver os produtos.</p>
+
+  <div class="acc-grupo">
+  <!-- EDITE AQUI: produtos de Apimentar as coisas (foto, nome, descrição e preço). Para adicionar, copie um bloco <div class="prato com-foto"> inteiro -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn com-capa cp-apimentar" id="acc-sx-apimentar-b" aria-expanded="false" aria-controls="acc-sx-apimentar">
+      <span>🌶️ Apimentar as coisas</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-sx-apimentar" role="region" aria-labelledby="acc-sx-apimentar-b" hidden>
+      <div class="prato com-foto">
+        <img src="fotos/HC583%20hotball%20morango.jpg" alt="Hot Ball Morango" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Hot Ball Morango</h3><span class="preco">R$ 15,00</span></div>
+          <p>Feita de óleo de girassol e revestida por cápsula de gelatina comestível. Beijável, com aroma agradável de morango. Ao romper, libera um óleo lubrificante. Não agride o preservativo.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC269%20powerblack%20hotball.jpg" alt="Hotball Power Black" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Hotball Power Black</h3><span class="preco">R$ 15,00</span></div>
+          <p>A cápsula de gelatina se rompe e libera óleo de canela, eucalipto e menta. Causa múltiplas sensações de aquecimento e refrescância intensa.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC110%20gel%20morango.jpg" alt="Gel Morango" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Gel Morango</h3><span class="preco">R$ 25,00</span></div>
+          <p>Gel térmico aromatizado. Massageie e depois assopre: a sensação de aquecimento intensifica. Degustando, aquece ainda mais.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC109%20gel%20chocolate.jpg" alt="Gel Chocolate" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Gel Chocolate</h3><span class="preco">R$ 25,00</span></div>
+          <p>Gel térmico aromatizado. Massageie e depois assopre: a sensação de aquecimento intensifica. Degustando, aquece ainda mais.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC111%20menta%20gel.jpg" alt="Gel Menta" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Gel Menta</h3><span class="preco">R$ 25,00</span></div>
+          <p>Gel térmico aromatizado. Massageie e depois assopre: a sensação de aquecimento intensifica. Degustando, aquece ainda mais.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC337%20gel%20power%20black.jpg" alt="Gel Power Black" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Gel Power Black</h3><span class="preco">R$ 25,00</span></div>
+          <p>Gel inovador para massagem corporal, com sabor e efeito único. Em contato com a pele aquece e, degustando, gela na boca.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC103%20excitation.jpg" alt="Creme Excitation" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Creme Excitation</h3><span class="preco">R$ 30,00</span></div>
+          <p>Lubrificante que provoca suave aquecimento, favorecendo o aumento do apetite sexual e a excitação.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC108%20delirium.jpg" alt="Creme Delirium" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Creme Delirium</h3><span class="preco">R$ 30,00</span></div>
+          <p>Lubrificante e excitante unissex que esquenta e esfria. Sensação alternada de aquecimento e refrescância, aumentando o desejo e o prazer.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC102%20Hardelay.jpg" alt="Creme Hardelay" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Creme Hardelay</h3><span class="preco">R$ 30,00</span></div>
+          <p>Retarda a ejaculação, aumentando o tempo de relação.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC159%20deep%20easy.jpg" alt="Creme Deep Easy" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Creme Deep Easy</h3><span class="preco">R$ 30,00</span></div>
+          <p>Estimulante afrodisíaco com vasodilatador, que aumenta o fluxo sanguíneo na região aplicada e a sensação de prazer, inibindo o desconforto na relação.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITE AQUI: produtos de Banho relaxante -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn com-capa cp-banho" id="acc-sx-banho-b" aria-expanded="false" aria-controls="acc-sx-banho">
+      <span>Banho relaxante ✨🫧</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-sx-banho" role="region" aria-labelledby="acc-sx-banho-b" hidden>
+      <div class="prato com-foto">
+        <img src="fotos/HC704%20trufa%20lavanda.jpg" alt="Sais de Banho Lavanda" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Sais de Banho Lavanda</h3><span class="preco">R$ 38,00</span></div>
+          <p>Trufa de sais de banho efervescente com aroma de lavanda. Na hidromassagem, faz espuma e promove um banho relaxante.</p>
+        </div>
+      </div>
+      <div class="prato com-foto">
+        <img src="fotos/HC703%20Trufa%20orquidea.jpg" alt="Sais de Banho Orquídea" loading="lazy">
+        <div class="corpo">
+          <div class="linha"><h3>Sais de Banho Orquídea</h3><span class="preco">R$ 38,00</span></div>
+          <p>Trufa de sais de banho efervescente com aroma de orquídea. Na hidromassagem, faz espuma e promove um banho relaxante.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fora de estoque: produtos da lista ESGOTADOS (no começo do código) vêm para cá sozinhos. Não precisa editar. -->
+  <div class="acordeao acordeao-estoque" hidden>
+    <button type="button" class="acc-btn" id="acc-sx-estoque-b" aria-expanded="false" aria-controls="acc-sx-estoque">
+      <span>Fora de estoque</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel acc-estoque" id="acc-sx-estoque" role="region" aria-labelledby="acc-sx-estoque-b" hidden></div>
+  </div>
   </div>
 </section>
 
@@ -1180,7 +1316,7 @@
 
   (function () {
     document.documentElement.classList.add('js');
-    var abas = ['inicio', 'quartos', 'cozinha', 'cardapio', 'localizacao'];
+    var abas = ['inicio', 'quartos', 'cozinha', 'cardapio', 'sexshop', 'localizacao'];
     var menu = document.getElementById('menu');
     var burger = document.getElementById('burger');
     var modalAberto = null;
