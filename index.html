@@ -401,6 +401,7 @@
   }
   .acc-painel[hidden] { display: none; }
   .acc-painel .prato { margin: 8px 0; }
+  .acc-nota { margin: 10px 4px 4px; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6d0f2a; }
 
   /* ---------- SEXSHOP: produtos com foto e botões com capa ---------- */
   .prato.com-foto { display: flex; gap: 12px; padding: 10px; }
@@ -502,6 +503,7 @@
   body .card .ref, body .prato .orig { color: #9d8b90; }
   body .acc-painel { background: #1b1015; }
   body .acordeao-estoque .acc-btn { background: #4a3d42; }
+  body .acc-nota { color: #e8869d; }
   body .prato.esgotado { background: #1a1013; box-shadow: none; }
   body .prato .selo { border-color: #e8869d; color: #e8869d; }
   body .btn.claro { background: transparent; color: #e8869d; border-color: #e8869d; }
@@ -699,94 +701,167 @@
   <p class="sub">Servida na sua suíte, 24 horas por dia. Toque em uma categoria para ver os pratos.</p>
 
   <div class="acc-grupo">
-  <!-- EDITE AQUI: porções (nome, descrição e preço) -->
-  <div class="acordeao">
-    <button type="button" class="acc-btn" id="acc-porcoes-b" aria-expanded="false" aria-controls="acc-porcoes">
-      <span>Porções</span><i aria-hidden="true">&#9662;</i>
-    </button>
-    <div class="acc-painel" id="acc-porcoes" role="region" aria-labelledby="acc-porcoes-b" hidden>
-      <div class="prato">
-        <div class="linha"><h3>Batata frita</h3><span class="preco">R$ 00,00</span></div>
-        <p>Porção de batata palito, acompanha molho da casa.</p>
-      </div>
-      <div class="prato">
-        <div class="linha"><h3>Porção de nuggets</h3><span class="preco">R$ 00,00</span></div>
-        <p>Nuggets crocantes. Acompanha molho da casa.</p>
-      </div>
-      <div class="prato">
-        <div class="linha"><h3>Tábua de frios</h3><span class="preco">R$ 00,00</span></div>
-        <p>Seleção de frios e torradas, acompanhado do molho da casa.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- EDITE AQUI: pratos executivos (descrições genéricas, troque pelas reais) -->
+  <!-- EDITE AQUI: Pratos executivos (nome, descrição e preço de cada item) -->
   <div class="acordeao">
     <button type="button" class="acc-btn" id="acc-executivos-b" aria-expanded="false" aria-controls="acc-executivos">
       <span>Pratos executivos</span><i aria-hidden="true">&#9662;</i>
     </button>
     <div class="acc-painel" id="acc-executivos" role="region" aria-labelledby="acc-executivos-b" hidden>
+      <p class="acc-nota">Para duas pessoas</p>
       <div class="prato">
-        <div class="linha"><h3>Lasanha à bolonhesa</h3><span class="preco">R$ 00,00</span></div>
-        <p>Prato executivo da casa, servido com acompanhamentos.</p>
+        <div class="linha"><h3>Escondidinho de carne</h3><span class="preco">R$ 50,00</span></div>
+        <p>Servido com arroz e batata frita.</p>
       </div>
       <div class="prato">
-        <div class="linha"><h3>Strogonoff de frango</h3><span class="preco">R$ 00,00</span></div>
-        <p>Prato executivo da casa, servido com acompanhamentos.</p>
+        <div class="linha"><h3>Filé a parmegiana</h3><span class="preco">R$ 50,00</span></div>
+        <p>Servido com arroz e batatas fritas.</p>
       </div>
       <div class="prato">
-        <div class="linha"><h3>Escondidinho de carne</h3><span class="preco">R$ 00,00</span></div>
-        <p>Prato executivo da casa, servido com acompanhamentos.</p>
+        <div class="linha"><h3>Strogonoff de frango</h3><span class="preco">R$ 50,00</span></div>
+        <p>Acompanha arroz e batata palha.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Lasanha bolonhesa</h3><span class="preco">R$ 48,00</span></div>
+        <p>Servido com arroz.</p>
       </div>
     </div>
   </div>
 
-  <!-- EDITE AQUI: pizzas (descrições genéricas, troque pelos ingredientes reais) -->
+  <!-- EDITE AQUI: Pizza (nome, descrição e preço de cada item) -->
   <div class="acordeao">
-    <button type="button" class="acc-btn" id="acc-pizzas-b" aria-expanded="false" aria-controls="acc-pizzas">
-      <span>Pizzas</span><i aria-hidden="true">&#9662;</i>
+    <button type="button" class="acc-btn" id="acc-pizza-b" aria-expanded="false" aria-controls="acc-pizza">
+      <span>Pizza</span><i aria-hidden="true">&#9662;</i>
     </button>
-    <div class="acc-painel" id="acc-pizzas" role="region" aria-labelledby="acc-pizzas-b" hidden>
+    <div class="acc-painel" id="acc-pizza" role="region" aria-labelledby="acc-pizza-b" hidden>
+      <p class="acc-nota">4 pedaços</p>
       <div class="prato">
-        <div class="linha"><h3>Calabresa</h3><span class="preco">R$ 00,00</span></div>
-        <p>Pizza de calabresa.</p>
+        <div class="linha"><h3>Calabresa</h3><span class="preco">R$ 30,00</span></div>
       </div>
       <div class="prato">
-        <div class="linha"><h3>4 queijos</h3><span class="preco">R$ 00,00</span></div>
-        <p>Pizza de quatro queijos.</p>
+        <div class="linha"><h3>Lombo com requeijão</h3><span class="preco">R$ 30,00</span></div>
       </div>
       <div class="prato">
-        <div class="linha"><h3>Frango com requeijão</h3><span class="preco">R$ 00,00</span></div>
-        <p>Pizza de frango com requeijão.</p>
+        <div class="linha"><h3>Marguerita</h3><span class="preco">R$ 30,00</span></div>
       </div>
       <div class="prato">
-        <div class="linha"><h3>Lombo com requeijão</h3><span class="preco">R$ 00,00</span></div>
-        <p>Pizza de lombo com requeijão.</p>
+        <div class="linha"><h3>Mussarela</h3><span class="preco">R$ 30,00</span></div>
       </div>
       <div class="prato">
-        <div class="linha"><h3>Marguerita</h3><span class="preco">R$ 00,00</span></div>
-        <p>Pizza marguerita.</p>
-      </div>
-      <div class="prato">
-        <div class="linha"><h3>Mussarela</h3><span class="preco">R$ 00,00</span></div>
-        <p>Pizza de mussarela.</p>
+        <div class="linha"><h3>Quatro queijos</h3><span class="preco">R$ 30,00</span></div>
       </div>
     </div>
   </div>
 
-  <!-- EDITE AQUI: sobremesas (nome, descrição e preço) -->
+  <!-- EDITE AQUI: Porções (nome, descrição e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-porcoes-b" aria-expanded="false" aria-controls="acc-porcoes">
+      <span>Porções</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-porcoes" role="region" aria-labelledby="acc-porcoes-b" hidden>
+      <p class="acc-nota">Serve duas pessoas</p>
+      <div class="prato">
+        <div class="linha"><h3>Batata frita</h3><span class="preco">R$ 25,00</span></div>
+        <p>Acompanha molho da casa e sachês de molho.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Nuggets</h3><span class="preco">R$ 28,00</span></div>
+        <p>Acompanha molho da casa e sachês de molho.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Tábua de frios</h3><span class="preco">R$ 30,00</span></div>
+        <p>Azeitona, queijo, presunto e salame. Acompanha torradas.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Arroz</h3><span class="preco">R$ 13,00</span></div>
+        <p>Uma porção individual de arroz soltinho.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITE AQUI: Lanches (nome, descrição e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-lanches-b" aria-expanded="false" aria-controls="acc-lanches">
+      <span>Lanches</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-lanches" role="region" aria-labelledby="acc-lanches-b" hidden>
+      <div class="prato">
+        <div class="linha"><h3>Misto quente com fritas</h3><span class="preco">R$ 23,00</span></div>
+        <p>Pão de forma, presunto e muçarela prensados na chapa e batata palito.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Bauru com fritas</h3><span class="preco">R$ 23,00</span></div>
+        <p>Pão de forma, presunto, muçarela, tomate e orégano prensados na chapa. Acompanha batata palito.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Misto quente</h3><span class="preco">R$ 13,00</span></div>
+        <p>Pão de forma, presunto e muçarela prensados na chapa.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Bauru</h3><span class="preco">R$ 13,00</span></div>
+        <p>Pão de forma, presunto, muçarela, tomate e orégano prensados na chapa.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITE AQUI: Café (nome, descrição e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-cafe-b" aria-expanded="false" aria-controls="acc-cafe">
+      <span>Café</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-cafe" role="region" aria-labelledby="acc-cafe-b" hidden>
+      <div class="prato">
+        <div class="linha"><h3>Café da manhã</h3><span class="preco">R$ 33,00</span></div>
+        <p>Café, leite, pão, torradas, bolacha doce, geleia, mel, manteiga, presunto, queijo, suco natural e frutas.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Cafezinho</h3><span class="preco">R$ 5,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Café com leite</h3><span class="preco">R$ 8,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Leite</h3><span class="preco">R$ 5,00</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITE AQUI: Sobremesas (nome, descrição e preço de cada item) -->
   <div class="acordeao">
     <button type="button" class="acc-btn" id="acc-sobremesas-b" aria-expanded="false" aria-controls="acc-sobremesas">
       <span>Sobremesas</span><i aria-hidden="true">&#9662;</i>
     </button>
     <div class="acc-painel" id="acc-sobremesas" role="region" aria-labelledby="acc-sobremesas-b" hidden>
+      <p class="acc-nota">Individual</p>
       <div class="prato">
-        <div class="linha"><h3>Taça de sorvete</h3><span class="preco">R$ 00,00</span></div>
-        <p>Taça de sorvete da casa.</p>
+        <div class="linha"><h3>Creme de papaya com licor de cassis</h3><span class="preco">R$ 20,00</span></div>
+        <p>Sorvete de creme batido com papaya e uma fina camada de licor de cassis.</p>
       </div>
       <div class="prato">
-        <div class="linha"><h3>Creme de papaya com cassis</h3><span class="preco">R$ 00,00</span></div>
-        <p>Creme de papaya servido com cassis.</p>
+        <div class="linha"><h3>Taça de sorvete</h3><span class="preco">R$ 20,00</span></div>
+        <p>02 bolas de sorvete de morango e/ou creme, com tubete e cobertura.</p>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Petit gâteau</h3><span class="preco">R$ 23,00</span></div>
+        <p>Bolinho de chocolate, com calda quente de chocolate e sorvete de creme ou morango.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITE AQUI: Sucos naturais (nome, descrição e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-sucos-b" aria-expanded="false" aria-controls="acc-sucos">
+      <span>Sucos naturais</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-sucos" role="region" aria-labelledby="acc-sucos-b" hidden>
+      <p class="acc-nota">Individual</p>
+      <div class="prato">
+        <div class="linha"><h3>Laranja</h3><span class="preco">R$ 10,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Mamão com laranja</h3><span class="preco">R$ 10,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Limonada suíça</h3><span class="preco">R$ 10,00</span></div>
       </div>
     </div>
   </div>
@@ -805,37 +880,130 @@
 <!-- ================= CARDÁPIO ================= -->
 <section id="aba-cardapio" class="aba">
   <h2>Cardápio</h2>
-  <p class="sub">Bebidas, drinks e conveniência.</p>
+  <p class="sub">Bebidas e conveniência. Toque em uma categoria para ver os produtos.</p>
 
-  <!-- EDITE AQUI: itens e preços de cada categoria -->
-  <h2>Bebidas</h2>
-  <div class="prato">
-    <div class="linha"><h3>Água</h3><span class="preco">R$ 00,00</span></div>
-  </div>
-  <div class="prato">
-    <div class="linha"><h3>Refrigerante lata</h3><span class="preco">R$ 00,00</span></div>
-    <p>350 ml</p>
-  </div>
-  <div class="prato">
-    <div class="linha"><h3>Cerveja long neck</h3><span class="preco">R$ 00,00</span></div>
+  <div class="acc-grupo">
+  <!-- EDITE AQUI: Bar (nome e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-cd-bar-b" aria-expanded="false" aria-controls="acc-cd-bar">
+      <span>Bar</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-cd-bar" role="region" aria-labelledby="acc-cd-bar-b" hidden>
+      <div class="prato">
+        <div class="linha"><h3>Água sem gás</h3><span class="preco">R$ 5,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Água com gás</h3><span class="preco">R$ 5,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Água de coco</h3><span class="preco">R$ 8,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Energético Monster</h3><span class="preco">R$ 20,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Smirnoff ICE</h3><span class="preco">R$ 15,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Keep Cooler</h3><span class="preco">R$ 15,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Champagne</h3><span class="preco">R$ 30,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Refrigerante (lata)</h3><span class="preco">R$ 6,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Cerveja</h3><span class="preco">R$ 7,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Heineken</h3><span class="preco">R$ 12,00</span></div>
+      </div>
+    </div>
   </div>
 
-  <h2>Drinks</h2>
-  <div class="prato">
-    <div class="linha"><h3>Nome do drink</h3><span class="preco">R$ 00,00</span></div>
-    <p>Ingredientes ou descrição breve.</p>
-  </div>
-  <div class="prato">
-    <div class="linha"><h3>Nome do drink</h3><span class="preco">R$ 00,00</span></div>
-    <p>Ingredientes ou descrição breve.</p>
+  <!-- EDITE AQUI: Adega (nome e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-cd-adega-b" aria-expanded="false" aria-controls="acc-cd-adega">
+      <span>Adega</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-cd-adega" role="region" aria-labelledby="acc-cd-adega-b" hidden>
+      <div class="prato">
+        <div class="linha"><h3>Mini Vodka (50ml)</h3><span class="preco">R$ 25,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Mini Whisky J.W. Black Label (50ml)</h3><span class="preco">R$ 33,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Mini Whisky Jack Label (50ml)</h3><span class="preco">R$ 33,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Whisky J.W. Red Label (dose)</h3><span class="preco">R$ 28,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Whisky J.W. Black Label (dose)</h3><span class="preco">R$ 38,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Whisky Jack Label (Garrafa 200ml)</h3><span class="preco">R$ 150,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Absolut Vodka (Garrafa 200ml)</h3><span class="preco">R$ 130,00</span></div>
+      </div>
+    </div>
   </div>
 
-  <h2>Conveniência</h2>
-  <div class="prato">
-    <div class="linha"><h3>Item de conveniência</h3><span class="preco">R$ 00,00</span></div>
+  <!-- EDITE AQUI: Cartela de vinhos (nome e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-cd-vinhos-b" aria-expanded="false" aria-controls="acc-cd-vinhos">
+      <span>Cartela de vinhos</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-cd-vinhos" role="region" aria-labelledby="acc-cd-vinhos-b" hidden>
+      <div class="prato">
+        <div class="linha"><h3>Tinto reservado Cabernet Sauvignon Concha y Toro</h3><span class="preco">R$ 65,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Tinto Reservado Carmenere Concha y Toro</h3><span class="preco">R$ 65,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Vinho Rose Moscatel Espumante Sardus</h3><span class="preco">R$ 65,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Vinho Moscatel Espumante Sardus</h3><span class="preco">R$ 65,00</span></div>
+      </div>
+    </div>
   </div>
-  <div class="prato">
-    <div class="linha"><h3>Item de conveniência</h3><span class="preco">R$ 00,00</span></div>
+
+  <!-- EDITE AQUI: Bomboniere (nome e preço de cada item) -->
+  <div class="acordeao">
+    <button type="button" class="acc-btn" id="acc-cd-bomboniere-b" aria-expanded="false" aria-controls="acc-cd-bomboniere">
+      <span>Bomboniere</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel" id="acc-cd-bomboniere" role="region" aria-labelledby="acc-cd-bomboniere-b" hidden>
+      <div class="prato">
+        <div class="linha"><h3>Chocolates</h3><span class="preco">R$ 5,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Kit Kat</h3><span class="preco">R$ 6,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Ruffles</h3><span class="preco">R$ 15,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Halls</h3><span class="preco">R$ 5,00</span></div>
+      </div>
+      <div class="prato">
+        <div class="linha"><h3>Trident</h3><span class="preco">R$ 5,00</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fora de estoque: os itens da lista ESGOTADOS (no começo do código) vêm para cá sozinhos. Não precisa editar. -->
+  <div class="acordeao acordeao-estoque" hidden>
+    <button type="button" class="acc-btn" id="acc-cd-estoque-b" aria-expanded="false" aria-controls="acc-cd-estoque">
+      <span>Fora de estoque</span><i aria-hidden="true">&#9662;</i>
+    </button>
+    <div class="acc-painel acc-estoque" id="acc-cd-estoque" role="region" aria-labelledby="acc-cd-estoque-b" hidden></div>
+  </div>
   </div>
 </section>
 
@@ -1296,7 +1464,6 @@
   // Exemplo com mais de um prato:  ['Frango com requeijão', 'Mussarela']
   // =====================================================================
   var ESGOTADOS = [
-    'Frango com requeijão'
   ];
 
   // Aplica a marca de esgotado e leva os pratos para "Fora de estoque"
